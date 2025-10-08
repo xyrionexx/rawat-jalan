@@ -1,0 +1,210 @@
+[
+    {
+      "model": "klinik.pasien",
+      "pk": 1,
+      "fields": {
+        "nama_pasien": "Ahmad Wijaya",
+        "no_ktp": "3201012345670001",
+        "alamat": "Jl. Merdeka No. 45, Jakarta Pusat",
+        "no_telp": "081234567890",
+        "tanggal_lahir": "1990-05-15",
+        "jenis_kelamin": "Laki-laki"
+      }
+    },
+    {
+      "model": "klinik.pasien",
+      "pk": 2,
+      "fields": {
+        "nama_pasien": "Siti Nurhaliza",
+        "no_ktp": "3201012345670002",
+        "alamat": "Jl. Sudirman No. 123, Jakarta Selatan",
+        "no_telp": "081234567891",
+        "tanggal_lahir": "1985-08-20",
+        "jenis_kelamin": "Perempuan"
+      }
+    },
+    {
+      "model": "klinik.pasien",
+      "pk": 3,
+      "fields": {
+        "nama_pasien": "Budi Santoso",
+        "no_ktp": "3201012345670003",
+        "alamat": "Jl. Gatot Subroto No. 78, Bandung",
+        "no_telp": "081234567892",
+        "tanggal_lahir": "1995-03-10",
+        "jenis_kelamin": "Laki-laki"
+      }
+    },
+    {
+      "model": "klinik.pasien",
+      "pk": 4,
+      "fields": {
+        "nama_pasien": "Rina Mulyani",
+        "no_ktp": "3201012345670004",
+        "alamat": "Jl. Asia Afrika No. 234, Bandung",
+        "no_telp": "081234567893",
+        "tanggal_lahir": "1992-11-25",
+        "jenis_kelamin": "Perempuan"
+      }
+    },
+    {
+      "model": "klinik.pasien",
+      "pk": 5,
+      "fields": {
+        "nama_pasien": "Eko Prasetyo",
+        "no_ktp": "3201012345670005",
+        "alamat": "Jl. Diponegoro No. 56, Surabaya",
+        "no_telp": "081234567894",
+        "tanggal_lahir": "1988-07-18",
+        "jenis_kelamin": "Laki-laki"
+      }
+    },
+    {
+      "model": "klinik.dokter",
+      "pk": 1,
+      "fields": {
+        "nama_dokter": "Sarah Permata",
+        "spesialisasi": "Umum",
+        "no_str": "STR-2020-001-12345",
+        "alamat": "Jl. Kesehatan No. 10, Jakarta",
+        "no_telp": "081298765432",
+        "jenis_kelamin": "Perempuan",
+        "jadwal_praktek": "Senin-Jumat 08.00-15.00"
+      }
+    },
+    {
+      "model": "klinik.dokter",
+      "pk": 2,
+      "fields": {
+        "nama_dokter": "Michael Tanuwijaya",
+        "spesialisasi": "Anak",
+        "no_str": "STR-2020-002-12346",
+        "alamat": "Jl. Pediatri No. 25, Bandung",
+        "no_telp": "081298765433",
+        "jenis_kelamin": "Laki-laki",
+        "jadwal_praktek": "Senin-Sabtu 09.00-16.00"
+      }
+    },
+    {
+      "model": "klinik.dokter",
+      "pk": 3,
+      "fields": {
+        "nama_dokter": "Linda Kartika",
+        "spesialisasi": "Gigi",
+        "no_str": "STR-2020-003-12347",
+        "alamat": "Jl. Dental Care No. 88, Surabaya",
+        "no_telp": "081298765434",
+        "jenis_kelamin": "Perempuan",
+        "jadwal_praktek": "Selasa-Jumat 10.00-17.00"
+      }
+    },
+    {
+      "model": "klinik.dokter",
+      "pk": 4,
+      "fields": {
+        "nama_dokter": "Rudi Hermawan",
+        "spesialisasi": "Jantung",
+        "no_str": "STR-2020-004-12348",
+        "alamat": "Jl. Kardiologi No. 15, Jakarta",
+        "no_telp": "081298765435",
+        "jenis_kelamin": "Laki-laki",
+        "jadwal_praktek": "Senin-Rabu 08.00-14.00"
+      }
+    },
+    {
+      "model": "klinik.kunjungan",
+      "pk": 1,
+      "fields": {
+        "id_pasien": 1,
+        "id_dokter": 1,
+        "tanggal_kunjungan": "2024-10-01",
+        "keluhan": "Demam tinggi sejak 3 hari yang lalu, disertai batuk dan pilek",
+        "diagnosa": "Influenza dengan gejala demam, batuk, dan pilek. Direkomendasikan istirahat dan konsumsi obat.",
+        "biaya": "150000.00"
+      }
+    },
+    {
+      "model": "klinik.kunjungan",
+      "pk": 2,
+      "fields": {
+        "id_pasien": 2,
+        "id_dokter": 2,
+        "tanggal_kunjungan": "2024-10-02",
+        "keluhan": "Anak demam dan rewel, tidak mau makan sejak kemarin",
+        "diagnosa": "Infeksi tenggorokan ringan pada anak. Diberikan antibiotik dan vitamin.",
+        "biaya": "200000.00"
+      }
+    },
+    {
+      "model": "klinik.kunjungan",
+      "pk": 3,
+      "fields": {
+        "id_pasien": 3,
+        "id_dokter": 3,
+        "tanggal_kunjungan": "2024-10-03",
+        "keluhan": "Sakit gigi bagian kiri bawah, bengkak dan nyeri saat makan",
+        "diagnosa": "Karies gigi molar dan peradangan gusi. Dilakukan pembersihan dan tambal gigi.",
+        "biaya": "350000.00"
+      }
+    },
+    {
+      "model": "klinik.kunjungan",
+      "pk": 4,
+      "fields": {
+        "id_pasien": 4,
+        "id_dokter": 1,
+        "tanggal_kunjungan": "2024-10-04",
+        "keluhan": "Sakit kepala berkepanjangan dan pusing saat beraktivitas",
+        "diagnosa": "Migren dan tekanan darah tinggi. Dianjurkan untuk kontrol rutin dan mengurangi stress.",
+        "biaya": "175000.00"
+      }
+    },
+    {
+      "model": "klinik.kunjungan",
+      "pk": 5,
+      "fields": {
+        "id_pasien": 5,
+        "id_dokter": 4,
+        "tanggal_kunjungan": "2024-10-05",
+        "keluhan": "Nyeri dada saat beraktivitas berat, sesak napas",
+        "diagnosa": "Hipertensi dan risiko penyakit jantung. Perlu pemeriksaan EKG lanjutan.",
+        "biaya": "500000.00"
+      }
+    },
+    {
+      "model": "klinik.kunjungan",
+      "pk": 6,
+      "fields": {
+        "id_pasien": 1,
+        "id_dokter": 1,
+        "tanggal_kunjungan": "2024-10-06",
+        "keluhan": "Kontrol kesehatan setelah sembuh dari flu",
+        "diagnosa": "Kondisi sudah membaik, tidak ada gejala flu. Pasien sehat.",
+        "biaya": "100000.00"
+      }
+    },
+    {
+      "model": "klinik.kunjungan",
+      "pk": 7,
+      "fields": {
+        "id_pasien": 3,
+        "id_dokter": 3,
+        "tanggal_kunjungan": "2024-10-07",
+        "keluhan": "Kontrol gigi setelah tambal, masih sedikit ngilu",
+        "diagnosa": "Kondisi tambalan baik, ngilu akan hilang dalam beberapa hari.",
+        "biaya": "150000.00"
+      }
+    },
+    {
+      "model": "klinik.kunjungan",
+      "pk": 8,
+      "fields": {
+        "id_pasien": 2,
+        "id_dokter": 2,
+        "tanggal_kunjungan": "2024-10-08",
+        "keluhan": "Anak batuk pilek lagi setelah main hujan-hujan",
+        "diagnosa": "ISPA ringan. Diberikan obat batuk dan vitamin.",
+        "biaya": "180000.00"
+      }
+    }
+  ]
